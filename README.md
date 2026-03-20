@@ -11,7 +11,7 @@ Passionate about building full-stack apps, blockchain systems, and AI tools.
 - B.E. Computer Science & Engineering, PSG College of Technology
 - I build projects across web, mobile, databases, and emerging tech
 - Currently exploring AI/ML and smart contract development
-- Reach me at: [your email here]
+- Reach me at: ajithkumark081000@gmail.com
 
 ---
 
