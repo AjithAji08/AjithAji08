@@ -1,6 +1,6 @@
 # Hi, I'm Ajith Kumar
 
-**Computer Science Student @ PSG College of Technology**
+**PSG College of Technology | BTecb IT**
 
 Passionate about building full-stack apps, blockchain systems, and AI tools.
 
